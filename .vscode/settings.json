@@ -1,0 +1,7 @@
+{
+    "ros.distro": "jazzy",
+    "cSpell.words": [
+        "apikey",
+        "dotenv"
+    ]
+}

@@ -1,0 +1,6 @@
+fastapi[all]
+python-dotenv
+uvicorn
+openai
+requests
+python-dotenv
